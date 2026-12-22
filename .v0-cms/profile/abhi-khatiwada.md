@@ -3,8 +3,8 @@ name: Abhi Khatiwada
 role: Frontend engineer & designer
 location: Nepal
 intro: I build responsive interfaces, visual systems, and thoughtful interactions.
-aboutLead: I care about visual clarity, responsive systems, and accessible UI that feels natural to use.
-aboutDetail: I turn early ideas into working experiences through practical frontend craft, considered interactions, and attention to every screen.
+aboutLead: I’m a frontend engineer and designer focused on visual clarity, responsive systems, and accessible UI that feels natural to use.
+aboutDetail: I turn early ideas into working experiences with practical frontend craft and thoughtful interactions—paying attention to how each screen reads, responds, and feels.
 availability: Open to thoughtful collaborations
 email: contact@abhi88.com.np
 website: https://abhi88.com.np

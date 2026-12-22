@@ -207,15 +207,18 @@ function Portfolio({ profile, projects, experience, certifications }: PortfolioP
           </section>
 
           <div className="ticker" aria-hidden="true">
-            <div className="ticker-track"><span>FRONTEND ENGINEERING</span><i>✳</i><span>VISUAL SYSTEMS</span><i>✳</i><span>INTERACTION DESIGN</span><i>✳</i><span>ACCESSIBLE BY DEFAULT</span><i>✳</i><span>FRONTEND ENGINEERING</span><i>✳</i><span>VISUAL SYSTEMS</span><i>✳</i></div>
+            <div className="ticker-track">
+              <div className="ticker-group"><span>FRONTEND ENGINEERING</span><i>*</i><span>VISUAL SYSTEMS</span><i>*</i><span>INTERACTION DESIGN</span><i>*</i><span>ACCESSIBLE BY DEFAULT</span><i>*</i></div>
+              <div className="ticker-group" aria-hidden="true"><span>FRONTEND ENGINEERING</span><i>*</i><span>VISUAL SYSTEMS</span><i>*</i><span>INTERACTION DESIGN</span><i>*</i><span>ACCESSIBLE BY DEFAULT</span><i>*</i></div>
+            </div>
           </div>
 
-          <section id="about" aria-labelledby="section-title-01" className="section-wrap content-section about-section" data-reveal>
+          <section id="about" aria-labelledby="section-title-01" className="section-wrap content-section about-section">
             <SectionHeading index="01" label="A little about me" title="Good interfaces make complex things feel simple." />
             <div className="about-copy"><p className="lead-copy">{profile.aboutLead}</p><p>{profile.aboutDetail}</p><a className="text-link" href={profile.website} target="_blank" rel="noreferrer">More about my work <Arrow diagonal /></a></div>
           </section>
 
-          <section id="skills" aria-labelledby="section-title-02" className="section-wrap content-section skills-section" data-reveal>
+          <section id="skills" aria-labelledby="section-title-02" className="section-wrap content-section skills-section">
             <SectionHeading index="02" label="What I work with" title="A toolkit for making the web work better." />
             <div className="skills-groups">
               <SkillGroup number="01" title="Frontend & craft" skills={profile.frontendSkills} featured />
