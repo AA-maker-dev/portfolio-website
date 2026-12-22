@@ -3,17 +3,17 @@
 @theme inline {
   --font-sans: var(--font-geist), Arial, sans-serif;
   --font-mono: var(--font-geist-mono), monospace;
-  --color-background: #171918;
-  --color-foreground: #f3f2eb;
+  --color-background: #141513;
+  --color-foreground: #f2f0ea;
 }
 
 :root {
   color-scheme: dark;
-  --ink: #171918;
-  --paper: #f3f2eb;
-  --muted: #a3a69e;
-  --accent: #c8ef5d;
-  --coral: #f58a74;
+  --ink: #141513;
+  --paper: #f2f0ea;
+  --muted: #a6a49d;
+  --accent: #c8ad7c;
+  --coral: #c8ad7c;
   --line: color-mix(in srgb, var(--paper) 16%, transparent);
   --surface: color-mix(in srgb, var(--paper) 5%, var(--ink));
   --surface-raised: color-mix(in srgb, var(--paper) 9%, var(--ink));
